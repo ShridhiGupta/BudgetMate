@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BudgetMate - Financial Budgeting Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">💰 BudgetMate</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#registration" class="nav-link">Register</a></li>
+                <li><a href="#budgeting" class="nav-link">Budget</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Financial Empowerment Platform</h1>
+            <p>Take control of your finances with smart budgeting tools</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="registration" class="card registration-section">
+            <div class="section-header">
+                <h2>👋 Welcome</h2>
+                <p>Enter your name to get started</p>
+            </div>
+            <form id="registerForm" class="form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Continue</button>
+            </form>
+        </section>
+
+        <section id="budgeting" class="card budgeting-section">
+            <div class="section-header">
+                <h2>💡 Budget Calculator</h2>
+                <p>Calculate your monthly savings potential</p>
+            </div>
+            <div class="budget-form">
+                <div class="input-group">
+                    <div class="form-group">
+                        <label for="income">Monthly Income</label>
+                        <div class="input-wrapper">
+                            <span class="currency">₹</span>
+                            <input type="number" id="income" placeholder="0" min="0">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="expenses">Monthly Expenses</label>
+                        <div class="input-wrapper">
+                            <span class="currency">₹</span>
+                            <input type="number" id="expenses" placeholder="0" min="0">
+                        </div>
+                    </div>
+                </div>
+                <button id="calculateBtn" class="btn btn-success btn-block">Calculate Savings</button>
+                <div id="savingsOutput" class="savings-result"></div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 BudgetMate. Your smart budgeting companion.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
